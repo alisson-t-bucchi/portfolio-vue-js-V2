@@ -46,8 +46,8 @@ const containerVariants = {
       opacity: 1,
       y: 0,
       transition: {
-        staggerChildren: 0.13,
-        duration: 0.6,
+        staggerChildren: 0.22,
+        duration: 1,
         ease: [0.22, 1, 0.36, 1],
       },
     },
@@ -62,7 +62,7 @@ const cardVariants = {
         opacity: 1,
         y: 0,
         transition: {
-            duration: 0.5,
+            duration: 1.1,
             ease: [0.22, 1, 0.36, 1],
         },
     },
@@ -336,7 +336,7 @@ export default function Cards() {
               : "grid gap-3 sm:grid-cols-2 xl:flex xl:overflow-x-auto xl:pb-2"}
             initial="hidden"
             whileInView="visible"
-            viewport={{ amount: 0.1, once: true }}
+            viewport={{ amount: 0.2, once: true }}
             variants={containerVariants}
           >
             {selectedProjects.map((project) => (
