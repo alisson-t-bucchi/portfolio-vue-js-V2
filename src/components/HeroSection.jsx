@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react"
 import { motion, useReducedMotion } from "motion/react"
 import { ArrowDownToLine, ArrowRight } from "lucide-react"
-import EngineeringIllustration from "../assets/images/hero-engineering-no-waves-2x.png"
+import EngineeringHubImage from "../assets/images/neon-data-engineering-hub.png"
 
 const resumeUrl = "https://issuu.com/alisson-tech-dev/docs/professional_skills_documents_alisson"
 const headingPrefix = "Building "
@@ -111,7 +111,7 @@ export default function HeroSection() {
           </motion.div>
         </div>
         <motion.div
-          className="relative mx-auto flex w-full max-w-[900px] items-center justify-center lg:scale-[1.08]"
+          className="relative mx-auto flex w-full max-w-[980px] items-center justify-center lg:scale-[1.12]"
           initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
           animate={introComplete ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
           transition={{
@@ -129,13 +129,9 @@ export default function HeroSection() {
             <div className="relative w-full">
               <div className="pointer-events-none absolute inset-[18%] rounded-full bg-blue-500/15 blur-3xl" />
               <img
-                src={EngineeringIllustration}
-                alt="Ilustração de engenharia de dados, qualidade, segurança e observabilidade"
-                className="relative h-auto w-full object-contain mix-blend-screen drop-shadow-[0_18px_40px_rgba(0,112,255,0.18)]"
-                style={{
-                  maskImage: "radial-gradient(ellipse 92% 92% at center, #000 72%, rgb(0 0 0 / 92%) 82%, transparent 100%)",
-                  WebkitMaskImage: "radial-gradient(ellipse 92% 92% at center, #000 72%, rgb(0 0 0 / 92%) 82%, transparent 100%)",
-                }}
+                src={EngineeringHubImage}
+                alt="Data engineering, quality engineering, security, performance and observability"
+                className="relative h-auto w-full object-contain drop-shadow-[0_18px_40px_rgba(0,112,255,0.18)]"
               />
             </div>
           </motion.div>
