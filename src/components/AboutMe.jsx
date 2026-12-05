@@ -1,13 +1,13 @@
 import { Check, Code2, Github, GraduationCap, Linkedin, Mail, MapPin, Settings2, ShieldCheck } from "lucide-react"
-import PersonalImage from "../assets/images/personal_image.webp"
+import PersonalImage from "../assets/images/personal_image.png"
 import { Reveal, RevealItem } from "./Reveal"
 
 const approach = [
-  { title: "Quality by design", detail: "Build with purpose and maintainability.", icon: Check },
-  { title: "Data-driven decisions", detail: "Turn data into useful insights.", icon: Code2 },
-  { title: "Automation as leverage", detail: "Reduce manual work and improve reliability.", icon: Settings2 },
+  { title: "Quality by design", detail: "Build reliable into every stage.", icon: Check },
+  { title: "Data-driven decisions", detail: "Turn data into insights.", icon: Code2 },
+  { title: "Automation at Scale", detail: "Reduce manual efforts.", icon: Settings2 },
   { title: "Reliability through observability", detail: "Monitor, understand and improve.", icon: ShieldCheck },
-  { title: "Continuous learning", detail: "Keep growing, always.", icon: GraduationCap },
+  { title: "Continuous improvement", detail: "Keep learning and building together.", icon: GraduationCap },
 ]
 
 export default function AboutMe() {
@@ -18,10 +18,10 @@ export default function AboutMe() {
           <img
             src={PersonalImage}
             alt="Alisson Bucchi"
-            className="h-28 w-28 rounded-xl object-cover object-top shadow-[0_8px_30px_rgba(27,104,197,.2)] transition duration-500 hover:scale-[1.04] hover:shadow-[0_8px_38px_rgba(27,140,255,.32)] sm:h-32 sm:w-32 lg:h-[240px] lg:w-[185px] xl:h-[290px] xl:w-[240px]"
+            className="h-25 w-25 rounded-full object-cover object-top shadow-[0_8px_30px_rgba(27,104,197,.2)] transition duration-500 hover:scale-[1.04] hover:shadow-[0_8px_38px_rgba(27,140,255,.32)] sm:h-32 sm:w-32 lg:h-[240px] lg:w-[185px] xl:h-[290px] xl:w-[240px]"
           />
-          <div className="flex w-full flex-nowrap items-center justify-center gap-3 whitespace-nowrap text-sm text-slate-400">
-            <span className="inline-flex items-center gap-2"><MapPin size={22} /> Brazil</span>
+          <div className="flex w-full flex-nowrap items-center justify-center gap-4 whitespace-nowrap text-sm text-slate-400">
+            {/* <span className="inline-flex items-center gap-1"><MapPin size={22} /> Brazil</span> */}
             <a href="https://www.linkedin.com/in/alisson-tex-bucchi/" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="transition-colors hover:text-sky-300"><Linkedin size={22} /></a>
             <a href="https://github.com/alisson-t-bucchi" target="_blank" rel="noreferrer" aria-label="GitHub" className="transition-colors hover:text-sky-300"><Github size={22} /></a>
             <a href="mailto:alisson.bucchi@outlook.com" aria-label="Email" className="transition-colors hover:text-sky-300"><Mail size={22} /></a>
@@ -32,7 +32,7 @@ export default function AboutMe() {
           <h2 className="text-2xl font-semibold tracking-tight text-slate-100 xl:text-[32px]">About <span className="text-sky-400">Me</span></h2>
           <p className="mt-3 text-sm text-slate-300 xl:text-lg">Hi, I&apos;m Alisson Bucchi.</p>
           <p className="mt-3 text-sm leading-6 text-slate-400 xl:text-lg xl:leading-[1.85rem]">
-            I&apos;m a Quality Engineering professional focused on building reliable software and data-driven systems. My experience combines test automation, data quality, security, performance and observability, with an expanding focus on data engineering and real-time processing.
+            I&apos;m a Quality Engineering professional focused on building reliable software and data-driven systems. I'm expanding my expertise in Data Engineering and Analytics, with a focus on building reliable, scalable and data-driven solutions.
           </p>
           <p className="mt-4 text-xs font-semibold text-slate-200 xl:text-base">Quality by design. Data-driven decisions. Automation as leverage.</p>
         </RevealItem>

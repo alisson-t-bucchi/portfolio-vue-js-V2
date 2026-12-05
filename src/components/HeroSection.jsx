@@ -1,14 +1,14 @@
 import { useEffect, useState } from "react"
 import { motion, useReducedMotion } from "motion/react"
 import { ArrowDownToLine, ArrowRight } from "lucide-react"
-import EngineeringHubImage from "../assets/images/neon-data-engineering-hub.png"
+import EngineeringHubImage from "../assets/images/neon-tech-engineering-infographic.png"
 
 const resumeUrl = "https://issuu.com/alisson-tech-dev/docs/professional_skills_documents_alisson"
 const headingPrefix = "Building "
 const headingHighlight = "reliable"
 const headingSuffix = " software and data systems."
 const headingText = `${headingPrefix}${headingHighlight}${headingSuffix}`
-const descriptionText = "I combine software quality, data engineering, automation, security, performance and observability to build scalable and trustworthy systems."
+const descriptionText = "I bring together Quality and Data Engineering with automation and observability."
 
 export default function HeroSection() {
   const prefersReducedMotion = useReducedMotion()
@@ -59,7 +59,7 @@ export default function HeroSection() {
       <div className="relative mx-auto grid w-full max-w-[1800px] items-center gap-8 px-5 py-14 sm:px-8 sm:py-20 lg:min-h-[490px] lg:grid-cols-[0.95fr_1.05fr] lg:gap-10 lg:px-10 lg:py-16 xl:gap-12 xl:px-12">
         <div className="relative z-10">
           <p className="mb-4 text-[11px] font-semibold uppercase tracking-[0.24em] text-sky-300 sm:text-xs">
-            Quality Engineering × Data Engineering
+            Quality & Data Engineering
           </p>
           <h1
             aria-label={headingText}
@@ -104,9 +104,9 @@ export default function HeroSection() {
             <a href="#contact" className="px-2 py-2 text-sm font-medium text-sky-300 underline-offset-4 hover:underline">
               Let&apos;s Connect →
             </a>
-            <p className="mt-5 flex w-full items-center gap-2 text-[11px] text-slate-400">
+            <p className="mt-5 flex w-full items-center gap-2 text-[13px] text-slate-400">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-              Currently building reliable, data-driven solutions.
+              Developing a real-time agro telemetry platform with Python, Kafka and PyFlink.
             </p>
           </motion.div>
         </div>
@@ -131,7 +131,7 @@ export default function HeroSection() {
               <img
                 src={EngineeringHubImage}
                 alt="Data engineering, quality engineering, security, performance and observability"
-                className="relative h-auto w-full object-contain drop-shadow-[0_18px_40px_rgba(0,112,255,0.18)]"
+                className="relative h-auto w-auto object-contain drop-shadow-[0_18px_40px_rgba(0,112,255,0.18)]"
               />
             </div>
           </motion.div>

@@ -48,6 +48,7 @@ export default function Layout({ children }) {
             ))}
           </div>
 
+          {/* 
           <div className="hidden items-center gap-4 text-slate-300 lg:flex">
             <a href="https://github.com/alisson-t-bucchi" target="_blank" rel="noreferrer" aria-label="GitHub" className="transition hover:text-sky-300"><Github size={16} /></a>
             <a href="https://www.linkedin.com/in/alisson-tex-bucchi/" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="transition hover:text-sky-300"><Linkedin size={16} /></a>
@@ -60,7 +61,10 @@ export default function Layout({ children }) {
             >
               Download Resume <ArrowUpRight size={14} />
             </a>
-          </div>
+          </div> 
+          */}
+
+
         </div>
       </nav>
 
