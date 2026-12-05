@@ -18,7 +18,7 @@ export default function AboutMe() {
           <img
             src={PersonalImage}
             alt="Alisson Bucchi"
-            className="h-25 w-25 rounded-full object-cover object-top shadow-[0_8px_30px_rgba(27,104,197,.2)] transition duration-500 hover:scale-[1.04] hover:shadow-[0_8px_38px_rgba(27,140,255,.32)] sm:h-32 sm:w-32 lg:h-[240px] lg:w-[185px] xl:h-[290px] xl:w-[240px]"
+            className="h-auto w-auto rounded-full object-cover object-top shadow-[0_8px_30px_rgba(27,104,197,.2)] transition duration-500 hover:scale-[1.04] hover:shadow-[0_8px_38px_rgba(27,140,255,.32)] sm:h-32 sm:w-32 lg:h-[240px] lg:w-[185px] xl:h-[290px] xl:w-[240px]"
           />
           <div className="flex w-full flex-nowrap items-center justify-center gap-4 whitespace-nowrap text-sm text-slate-400">
             {/* <span className="inline-flex items-center gap-1"><MapPin size={22} /> Brazil</span> */}

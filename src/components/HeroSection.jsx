@@ -96,13 +96,13 @@ export default function HeroSection() {
             }}
           >
             <a href="#projects" className="inline-flex items-center gap-2 rounded-md bg-blue-600 px-4 py-3 text-sm font-semibold text-white shadow-[0_0_24px_rgba(0,112,255,0.35)] transition hover:bg-blue-500">
-              Explore My Projects <ArrowRight size={16} />
+              Explore My Projects
             </a>
-            <a href={resumeUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-md border border-slate-500/60 px-4 py-3 text-sm font-semibold text-slate-100 transition hover:border-sky-400 hover:bg-white/5">
-              <ArrowDownToLine size={15} /> Download Resume
-            </a>
+            {/* <a href={resumeUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-md border border-slate-500/60 px-4 py-3 text-sm font-semibold text-slate-100 transition hover:border-sky-400 hover:bg-white/5"> 
+            Download Resume
+            </a> */}
             <a href="#contact" className="px-2 py-2 text-sm font-medium text-sky-300 underline-offset-4 hover:underline">
-              Let&apos;s Connect →
+              Let's Connect
             </a>
             <p className="mt-5 flex w-full items-center gap-2 text-[13px] text-slate-400">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />

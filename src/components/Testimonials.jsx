@@ -23,8 +23,8 @@ const testimonials = [
 export default function Testimonials() {
   return (
     <section id="contact" className="scroll-mt-24">
-      <Reveal className="mx-auto grid w-full max-w-[1800px] grid-cols-1 px-5 py-9 sm:px-8 lg:px-10 lg:py-11 xl:px-12 xl:py-12">
-        <RevealItem id="testimonials" className="pb-8 lg:pb-10 xl:pb-12">
+      <Reveal className="mx-auto grid w-full max-w-[1800px] grid-cols-1 px-5 py-9 sm:px-8 lg:px-10 lg:py-11 xl:grid-cols-[minmax(0,1.7fr)_minmax(20rem,1fr)] xl:items-stretch xl:gap-8 xl:px-12 xl:py-12">
+        <RevealItem id="testimonials" className="min-w-0 pb-8 lg:pb-10 xl:pb-0">
           <div className="flex items-center gap-3 text-sky-400"><Quote size={20} /><p className="text-xs font-semibold uppercase tracking-[0.18em] xl:text-sm">What People Say</p></div>
           <div className="mt-5 grid gap-4 md:grid-cols-2">
             {testimonials.map((testimonial) => (
@@ -43,14 +43,14 @@ export default function Testimonials() {
           </div>
         </RevealItem>
 
-        <RevealItem className="relative isolate flex min-h-56 flex-col justify-center overflow-hidden border-t border-sky-400/50 pt-7 sm:pt-8 lg:pt-10 xl:pt-12">
+        <RevealItem className="relative isolate flex min-h-56 flex-col justify-center overflow-hidden border-t border-sky-400/50 pt-7 sm:pt-8 lg:pt-10 xl:border-l xl:border-t-0 xl:pl-8 xl:pt-0">
           <motion.img
             src={ContactGlobe}
             alt=""
             aria-hidden="true"
             animate={{ y: [0, -5, 0], rotate: [0, 1, 0] }}
             transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-            className="pointer-events-none absolute bottom-0 right-0 z-0 w-56 max-w-none object-contain opacity-70 mix-blend-screen sm:w-64 lg:w-72"
+            className="pointer-events-none absolute bottom-0 right-0 z-0 w-56 max-w-none object-contain opacity-70 mix-blend-screen sm:w-64 xl:w-56"
           />
           <div className="relative z-10 max-w-[88%]">
             <p className="text-xl font-semibold tracking-tight text-slate-100 sm:text-2xl xl:text-3xl">Let&apos;s Build Something Reliable.</p>
