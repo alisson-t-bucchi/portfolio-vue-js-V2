@@ -5,8 +5,10 @@ import AboutMe from "./components/AboutMe"
 import { CertificationsSection, ExperienceSection } from "./components/PortfolioHighlights"
 import Testimonials from "./components/Testimonials"
 import TechStack from "./components/TechStack"
+import ShillsAndTechnology from "./components/SkillsAndTechnology"
 import { Analytics } from "@vercel/analytics/react"
 import { MotionConfig } from "motion/react"
+import Contact from "./components/Contact"
 
 function App() {
   return (
@@ -17,9 +19,10 @@ function App() {
         <AboutMe />
         <ExperienceSection />
         <ProjectCardsNew />
-        <TechStack />
+        <ShillsAndTechnology />
         <CertificationsSection />
         <Testimonials />
+        <Contact />
       </Layout>
       <Analytics />
     </div>
