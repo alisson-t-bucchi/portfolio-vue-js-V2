@@ -1,40 +1,40 @@
 import { motion } from "motion/react"
 import { ArrowUpRight, Github } from "lucide-react"
 import { useState } from "react"
-import { Reveal, RevealItem } from "./Reveal"
+import { Reveal, RevealItem } from "../../components/shared/Reveal"
 
-import ComingSoon from "../assets/images/coming-soon.webp"
+import ComingSoon from "../../assets/images/coming-soon.webp"
 //
-import SaucedemoPage from "../assets/images/saucedemo-page.webp"
+import SaucedemoPage from "../../assets/images/saucedemo-page.webp"
 //
-import CostOfLivingPredictor from "../assets/images/cost-of-living-ai.webp"
+import CostOfLivingPredictor from "../../assets/images/cost-of-living-ai.webp"
 //
-import AIChefDeCuisine from "../assets/images/ai-chef-de-cuisine.webp"
-import AIChefDeCuisineVideo from "../assets/videos/ai-chef-de-cuisine.mp4"
+import AIChefDeCuisine from "../../assets/images/ai-chef-de-cuisine.webp"
+import AIChefDeCuisineVideo from "../../assets/videos/ai-chef-de-cuisine.mp4"
 //
-import DashboardPowerBI_1 from "../assets/images/DashboardPowerBI-1.png"
-import DashboardPowerrBI_1Video from "../assets/videos/power-bi-dashboards.mp4"
+import DashboardPowerBI_1 from "../../assets/images/DashboardPowerBI-1.png"
+import DashboardPowerrBI_1Video from "../../assets/videos/power-bi-dashboards.mp4"
 //
-import BugBank from "../assets/images/bug-bank.webp"
-import BrowserStackDemo from "../assets/images/browser-stack-demo.webp"
+import BugBank from "../../assets/images/bug-bank.webp"
+import BrowserStackDemo from "../../assets/images/browser-stack-demo.webp"
 
 //import icons//
-import JavaScriptIcon from "../assets/icons/javascript-original.svg"
-import PlaywrightIcon from "../assets/icons/playwright-original.svg"
-import PythonIcon from "../assets/icons/python-original.svg"
-import AllureIcon from "../assets/icons/allure-framework.svg"
-import CypressIcon from "../assets/icons/cypressio-original.svg"
-import K6Icon from "../assets/icons/k6-original.svg"
-import ScikitlearnIcon from "../assets/icons/scikitlearn-original.svg"
-import StreamlitIcon from "../assets/icons/streamlit-original-wordmark.svg"
-import PandasIcon from "../assets/icons/pandas-original-wordmark.svg"
-import CohereIcon from "../assets/icons/cohere-color.svg"
-import MySQLIcon from "../assets/icons/mysql-original-wordmark.svg"
-import PowerBIIcon from "../assets/icons/power-bi-icon.svg"
-import GitHubActionsIcon from "../assets/icons/githubactions-original.svg"
-import MochaReportIcon from "../assets/icons/mocha-original.svg"
-import RobotFrameworkIcon from "../assets/icons/robotframework-original.svg"
-import GreatExpectationsIcon from "../assets/icons/gx-logo.svg"
+import JavaScriptIcon from "../../assets/icons/javascript-original.svg"
+import PlaywrightIcon from "../../assets/icons/playwright-original.svg"
+import PythonIcon from "../../assets/icons/python-original.svg"
+import AllureIcon from "../../assets/icons/allure-framework.svg"
+import CypressIcon from "../../assets/icons/cypressio-original.svg"
+import K6Icon from "../../assets/icons/k6-original.svg"
+import ScikitlearnIcon from "../../assets/icons/scikitlearn-original.svg"
+import StreamlitIcon from "../../assets/icons/streamlit-original-wordmark.svg"
+import PandasIcon from "../../assets/icons/pandas-original-wordmark.svg"
+import CohereIcon from "../../assets/icons/cohere-color.svg"
+import MySQLIcon from "../../assets/icons/mysql-original-wordmark.svg"
+import PowerBIIcon from "../../assets/icons/power-bi-icon.svg"
+import GitHubActionsIcon from "../../assets/icons/githubactions-original.svg"
+import MochaReportIcon from "../../assets/icons/mocha-original.svg"
+import RobotFrameworkIcon from "../../assets/icons/robotframework-original.svg"
+import GreatExpectationsIcon from "../../assets/icons/gx-logo.svg"
 
 
 const containerVariants = {
@@ -276,7 +276,7 @@ const ProjectCard = ({ image, title, description, icons, code, video, category }
   >
     <div className="relative h-32 overflow-hidden border-b border-sky-300/15 sm:h-36">
       <img src={image} alt="" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
-      <span className="absolute left-3 top-2.5 rounded-full border border-emerald-200/50 bg-emerald-400 px-2.5 py-1 text-[10px] font-semibold text-emerald-950 shadow-[0_2px_12px_rgba(52,211,153,0.3)]">{category}</span>
+      <span className="absolute left-3 top-2.5 rounded-full border border-emerald-200/50 bg-emerald-500 px-2.5 py-1 text-[10px] font-semibold text-emerald-950 shadow-[0_2px_12px_rgba(52,211,153,0.3)]">{category}</span>
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0a1729]/45 via-transparent to-white/[0.04]" />
     </div>
     <div className="flex flex-1 flex-col p-4 sm:p-[18px]">

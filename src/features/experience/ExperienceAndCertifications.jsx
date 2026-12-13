@@ -1,8 +1,8 @@
 import { ArrowUpRight, Award, Cloud, Sparkles } from "lucide-react"
-import { Reveal, RevealItem } from "./Reveal"
-import expleoLogo from "../assets/images/expleo-logo.webp"
-import logicalisLogo from "../assets/images/logicalis-logo.webp"
-import solinftecLogo from "../assets/images/solinftec-logo.webp"
+import { Reveal, RevealItem } from "../../components/shared/Reveal"
+import expleoLogo from "../../assets/images/expleo-logo.webp"
+import logicalisLogo from "../../assets/images/logicalis-logo.webp"
+import solinftecLogo from "../../assets/images/solinftec-logo.webp"
 
 const experiences = [
   {
@@ -73,7 +73,7 @@ const credentials = [
   { title: "Python Professional Certificate", provider: "Python Institute", year: "Issued 2024", icon: Award },
 ]
 
-export function ExperienceSection() {
+function ExperienceSection() {
   return (
     <section id="experience" className="scroll-mt-24 border-b border-white/[0.07]">
       <Reveal className="mx-auto grid w-full max-w-[1800px] gap-6 px-5 py-9 sm:px-8 md:grid-cols-[260px_minmax(0,1fr)] md:gap-9 lg:px-10 lg:py-11 xl:grid-cols-[300px_minmax(0,1fr)] xl:gap-12 xl:px-12 xl:py-12">
@@ -124,7 +124,7 @@ export function ExperienceSection() {
   )
 }
 
-export function CertificationsSection() {
+function CertificationsSection() {
   return (
     <section id="certifications" className="scroll-mt-24 border-b border-white/[0.07]">
       <Reveal className="mx-auto grid w-full max-w-[1800px] gap-6 px-5 py-9 sm:px-8 md:grid-cols-[260px_minmax(0,1fr)] md:gap-9 lg:px-10 lg:py-11 xl:grid-cols-[300px_minmax(0,1fr)] xl:gap-12 xl:px-12 xl:py-12">
@@ -153,5 +153,14 @@ export function CertificationsSection() {
         </RevealItem>
       </Reveal>
     </section>
+  )
+}
+
+export function ExperienceAndCertifications() {
+  return (
+    <>
+      <ExperienceSection />
+      <CertificationsSection />
+    </>
   )
 }

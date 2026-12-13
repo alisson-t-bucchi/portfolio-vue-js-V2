@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { ArrowUpRight, Github, Linkedin, Mail, Menu, X } from "lucide-react"
+import { Menu, X } from "lucide-react"
 import { SpeedInsights } from "@vercel/speed-insights/react"
 
 const navigation = [

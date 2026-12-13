@@ -1,14 +1,10 @@
 import {
-  ArrowRight,
   BrainCircuit,
-  ChartNoAxesCombined,
   Database,
   Eye,
-  GraduationCap,
-  LockKeyhole,
   ShieldCheck,
 } from "lucide-react"
-import { Reveal, RevealItem } from "./Reveal"
+import { Reveal, RevealItem } from "../../components/shared/Reveal"
 
 const techStack = [
   {

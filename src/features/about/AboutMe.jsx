@@ -1,6 +1,6 @@
-import { Check, Code2, Github, GraduationCap, Linkedin, Mail, MapPin, Settings2, ShieldCheck } from "lucide-react"
-import PersonalImage from "../assets/images/personal_image.png"
-import { Reveal, RevealItem } from "./Reveal"
+import { Check, Code2, Github, GraduationCap, Linkedin, Mail, Settings2, ShieldCheck } from "lucide-react"
+import PersonalImage from "../../assets/images/personal_image.png"
+import { Reveal, RevealItem } from "../../components/shared/Reveal"
 
 const approach = [
   { title: "Quality by design", detail: "Build reliable into every stage.", icon: Check },
@@ -32,7 +32,7 @@ export default function AboutMe() {
           <h2 className="text-2xl font-semibold tracking-tight text-slate-100 xl:text-[32px]">About <span className="text-sky-400">Me</span></h2>
           <p className="mt-3 text-sm text-slate-300 xl:text-lg">Hi, I&apos;m Alisson Bucchi.</p>
           <p className="mt-3 text-sm leading-6 text-slate-400 xl:text-lg xl:leading-[1.85rem]">
-            I&apos;m a Quality Engineering professional focused on building reliable software and data-driven systems. I'm expanding my expertise in Data Engineering and Analytics, with a focus on building reliable, scalable and data-driven solutions.
+            I&apos;m a Quality Engineering professional focused on building reliable software and data-driven systems. I&apos;m expanding my expertise in Data Engineering and Analytics, with a focus on building reliable, scalable and data-driven solutions.
           </p>
           <p className="mt-4 text-xs font-semibold text-slate-200 xl:text-base">Quality by design. Data-driven decisions. Automation as leverage.</p>
         </RevealItem>

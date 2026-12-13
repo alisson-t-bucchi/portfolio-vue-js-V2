@@ -1,7 +1,7 @@
 import { motion } from "motion/react"
-import { ArrowDownToLine, Linkedin, Mail, Quote } from "lucide-react"
-import ContactGlobe from "../assets/images/contact-tech-globe.png"
-import { Reveal, RevealItem } from "./Reveal"
+import { ArrowDownToLine, Linkedin, Mail } from "lucide-react"
+import ContactGlobe from "../../assets/images/contact-tech-globe.png"
+import { Reveal, RevealItem } from "../../components/shared/Reveal"
 
 export default function Contact() {
   return (

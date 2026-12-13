@@ -1,8 +1,7 @@
-import { motion } from "motion/react"
-import { ArrowDownToLine, Linkedin, Mail, Quote } from "lucide-react"
-import Person1 from "../assets/images/patricia-moutinho.webp"
-import Person2 from "../assets/images/eduardo-donzelli.webp"
-import { Reveal, RevealItem } from "./Reveal"
+import { Quote } from "lucide-react"
+import Person1 from "../../assets/images/patricia-moutinho.webp"
+import Person2 from "../../assets/images/eduardo-donzelli.webp"
+import { Reveal, RevealItem } from "../../components/shared/Reveal"
 
 const testimonials = [
   {
